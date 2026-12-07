@@ -1,10 +1,27 @@
 # 8-Bit Multi-Cycle CPU Design in Logisim
 
-> **⚠️ Akademik Uyarı / Academic Disclaimer:**
-> Bu proje akademik portfolyo amacıyla paylaşılmıştır, derste doğrudan kopyalanarak kullanılması akademik dürüstlük kurallarına aykırıdır.
+> **⚠️ Academic Disclaimer:**
+> This project is shared as part of an academic portfolio. Copying it directly for coursework violates academic integrity rules.
 
 ## 🚀 Project Overview
-This repository contains the design and implementation of a simple multi-cycle central processing unit (CPU).Developed as part of the EE 203 Digital Systems Design course at MEF University, this project processes 8-bit data through various register transfers and Arithmetic Logic Unit (ALU) operations over a common 8-bit bus.The entire architecture is built at the logic gate level using Logisim.
+This repository contains the design and implementation of a simple multi-cycle central processing unit (CPU). Developed as part of the EE 203 Digital Systems Design course at MEF University, this project processes 8-bit data through various register transfers and Arithmetic Logic Unit (ALU) operations over a common 8-bit bus. The entire architecture is built at the logic gate level using Logisim.
+
+## 🖼️ Schematics
+
+<p align="center">
+  <img src="Cpu.png" alt="Top-level CPU: datapath, register bank and shared 8-bit bus" width="520"><br>
+  <em>Top-level CPU: datapath, register bank and shared 8-bit bus</em>
+</p>
+
+<p align="center">
+  <img src="ControlUnit.png" alt="Hard-wired control unit" width="620"><br>
+  <em>Hard-wired control unit</em>
+</p>
+
+<p align="center">
+  <img src="Alu.png" alt="ALU (add/subtract)" width="520"><br>
+  <em>ALU (add/subtract)</em>
+</p>
 
 ## 🧠 System Architecture
 The CPU architecture is structurally divided into a Data Path and a hard-wired Control Unit.
@@ -44,7 +61,7 @@ Unlike generic single-cycle architectures, instructions here take multiple clock
 
 ## 📁 Repository Contents
 * `*.circ` Files: The primary Logisim circuit files containing the complete processor, including the customized subcircuits for cleaner design.
-* `Images/`: Schematics of the Datapath, Control Unit, and ALU modules.
+* `Cpu.png`, `ControlUnit.png`, `Alu.png`: Schematics of the top-level CPU, the control unit and the ALU.
 
 ## 🛠️ How to Simulate
 1.  Download and install Logisim.
@@ -56,4 +73,4 @@ Unlike generic single-cycle architectures, instructions here take multiple clock
 ---
 ### 👨‍💻 About the Author
 **Ömer Akçakaya**
-A Computer Engineering student at MEF University pursuing a minor in Data Science and Artificial Intelligence. Passionate about building robust logic architectures and currently shaping a career around backend and cloud technologies. Connect with me on GitHub or LinkedIn to discuss digital systems, backend engineering, or Java-driven projects!
+A Computer Engineering student at MEF University pursuing a minor in Data Science and Artificial Intelligence. Interested in backend development, Linux and networking, and data science and AI. Connect with me on [LinkedIn](https://www.linkedin.com/in/omer-akcakaya) or [GitHub](https://github.com/Dubomr).
