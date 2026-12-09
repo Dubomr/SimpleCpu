@@ -3,6 +3,8 @@
 > **⚠️ Academic Disclaimer:**
 > This project is shared as part of an academic portfolio. Copying it directly for coursework violates academic integrity rules.
 
+> **▶ Try it in your browser:** an interactive emulator of this CPU runs on my portfolio. Write a program, then step through T0–T3 one clock cycle at a time: [dubomr.github.io/#simplecpu](https://dubomr.github.io/#simplecpu)
+
 ## 🚀 Project Overview
 This repository contains the design and implementation of a simple multi-cycle central processing unit (CPU). Developed as part of the EE 203 Digital Systems Design course at MEF University, this project processes 8-bit data through various register transfers and Arithmetic Logic Unit (ALU) operations over a common 8-bit bus. The entire architecture is built at the logic gate level using Logisim.
 
