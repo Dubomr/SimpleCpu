@@ -38,7 +38,7 @@ The CPU architecture is structurally divided into a Data Path and a hard-wired C
 
 ### 3. Control Unit
 * Governs the execution of operations by asserting control signals in precise sequences.
-* Utilizes a 2-bit counter to accurately step through multi-cycle instructions (`T0`, `T1`, `T2`).
+* Utilizes a 2-bit counter to step through multi-cycle instructions (`T0`–`T3`): `mv` and `mvi` finish in `T1`, `add` and `sub` in `T3`.
 * Decodes the instruction directly from the `IR` to orchestrate data movement, multiplexer routing, and ALU activation.
 
 ## 💻 Instruction Set Architecture (ISA)
@@ -57,7 +57,7 @@ The CPU handles 8-bit instructions formatted strictly as `IIXXXYYY`.
 ## ⏱️ Multi-Cycle Execution (Timing)
 Unlike generic single-cycle architectures, instructions here take multiple clock cycles to fully complete, optimizing bus usage for operations requiring multiple transfers. Execution begins when the `Run` signal is asserted and concludes with a `Done` output.
 * **T0 (Fetch):** The instruction fetch step where the control unit simply asserts `IRin`.
-* **T1 - T2 (Execute & Write-Back):** Execution states where operands are routed (`Ain`, `Ryout`), ALU operations are calculated, and results are written back to the destination register (`Rxin`, `Bin`).
+* **T1 – T3 (Execute & Write-Back):** `mv` and `mvi` write `Rx` in `T1` (`Ryout` or `DINout`, `Rxin`, `Done`). `add` and `sub` load `A` from `Rx` in `T1` (`Rxout`, `Ain`), compute `A ± Ry` into `B` in `T2` (`Ryout`, `Bin`, with the add/subtract select for `sub`), and write `B` back to `Rx` in `T3` (`Bout`, `Rxin`, `Done`).
 
 ## 📁 Repository Contents
 * `*.circ` Files: The primary Logisim circuit files containing the complete processor, including the customized subcircuits for cleaner design.
